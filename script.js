@@ -1,7 +1,7 @@
 
 // Author => Jomaa Saeed Mansour
 
-let num = "hello" * 5;
+let num = "hello" * 5; // 5 hello 
 let num2 = num;
 console.log(num);
 console.log(typeof num)
